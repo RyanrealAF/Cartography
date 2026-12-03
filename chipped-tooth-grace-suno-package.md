@@ -1,9 +1,14 @@
 # Chipped Tooth Grace — Suno Package
 
-*Dec 2 blend delivered 2026-12-02 in side chat e532ff30-55cf-4525-87e9-9e5964ff2e29 (assistant message, 14:34 PST). Ryan's pasted version as the spine, FLEX BITCH folded in. Song block 4,124 chars, style prompt 369 chars — both under cap. Replaces the Dec 1 package, kept on file as chipped-tooth-grace-suno-package.md.*
+*Final cut from Ryan's Google Doc "Beautiful shit" (created Dec 2 17:39 PST), delivered Dec 3 2026. Menacing-laugh cut: "I still make beautiful shit" lands 10 times, "That's the fucking flex, bitch" lands 13 times. Replaces the Dec 2 blend in place; same filename, app.js entry untouched. No style prompt in the Doc — lyrics verbatim.*
 
 ```
+Beautiful shit
+
 [INTRO]
+[Menacing laugh]
+That's the fucking flex, bitch
+
 [beatless, deep dry close-mic male vocal, calm dismissive confidence]
 You thought the ugly made me ugly
 That's where you got it twisted
@@ -13,6 +18,8 @@ I've lived through shit you couldn't sit with
 And somehow
 I still make beautiful shit
 That's the fucking flex, bitch
+[Menacing laugh]
+That's the fucking flex, bitch
 
 [VERSE 1]
 [down-tempo conversational rap, heavy pocket, deliberate bounce, crisp consonants, riding the bounce]
@@ -21,7 +28,11 @@ Put a melody over what I couldn't describe
 Made a little bit of gold from a whole lotta grime
 Turned a hell of a chapter to a hell of a rhyme
 They left me nothing but wreckage
-I made a palace from the mess
+I made a palace from the mess.
+
+[Menacing laugh]
+That's the fucking flex, bitch
+
 They gave me silence, a sentence
 I made a sermon from the stress
 I don't need your permission, your pardon, your praise
@@ -35,6 +46,10 @@ I still make beautiful shit
 After all of that bullshit
 Still got a soul full of color
 Still make a masterpiece outta this shit
+
+[Menacing laugh]
+That's the fucking flex, bitch
+
 You can talk, you can judge, you can run your damn lips
 I don't give a fuck, I'm still making this shit
 I still make beautiful shit
@@ -46,6 +61,10 @@ I don't need a clean slate, I can work with the stains
 I can make something bloom in the cracks of the pavement
 Got a head full of storms and a heart full of strange
 Still creating little wonders while I'm carrying weight
+
+[Menacing laugh]
+That's the fucking flex, bitch
+
 They tried to buy me with a smile
 I made a crown out of the trial
 They tried to trap me with a kiss
@@ -58,6 +77,10 @@ Now the whole damn room gotta deal with what's next
 [HOOK]
 [more forceful delivery, bouncing bass, hard claps, brief vocal ruptures]
 I still make beautiful shit
+
+[Menacing laugh]
+That's the fucking flex, bitch
+
 After all of that bullshit
 Still got a soul full of color
 Still make a masterpiece outta this shit
@@ -94,6 +117,10 @@ Still got rhythm in the wreckage
 Still got vision in the mess
 Still got beauty in the basement
 Still got fire in the chest
+
+[Menacing laugh]
+That's the fucking flex, bitch
+
 I don't need to be admired
 I don't need to be accepted
 I just need another canvas
@@ -119,6 +146,8 @@ I still make beautiful shit
 I still make beautiful shit
 I still make beautiful shit
 That's the fucking flex, bitch
+[Menacing laugh]
+That's the fucking flex, bitch
 
 [OUTRO]
 [beat drops away, dry close-mic baritone]
@@ -128,12 +157,4 @@ Not the people saying I'm different
 The fact that I can walk through all that ugly
 And still make something beautiful
 That's the fucking flex, bitch
-```
-
-```
-Style Prompt:
-dark drill trap, down-tempo conversational rap, slow heavy bounce, 84 BPM, rolling hi-hats, heavy low-end 808 bounce, sparse piano and sub, dry close-mic male spoken rap with clipped hard-attack delivery and deliberate pocket riding the bounce, confident male vocal, chanted hook not melodic, raw explicit adult delivery, no euphemism, clean mix separation, no autotune
-
-Arrangement:
-beatless spoken intro, down-tempo Verse 1, heavy bounce Hook, laid-back Verse 2, forceful Hook with grace chant, stripped Bridge, heavier Final Verse, full Final Hook with triple repeat, beatless Outro
 ```

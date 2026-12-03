@@ -54,7 +54,8 @@ const artifacts=[
 ["Ms. Ghost — Polished Version","relationship","Polished version — three lines tightened.","ms-ghost-polished.md"],
 ["Chipped Tooth Grace — Suno Package","narrative","Suno-ready package — beauty out of bait, bruise, and trap.","chipped-tooth-grace-suno-package.md"],
 ["Two Ponds Down the Road","narrative","Spoken-word sermon — open water, two ponds down the road.","two-ponds-down-the-road.md"],
-["VIP of a Different Kind","narrative","Spoken-word sermon — the black carpet.","vip-of-a-different-kind-suno-package.md"]
+["VIP of a Different Kind","narrative","Spoken-word sermon — the black carpet.","vip-of-a-different-kind-suno-package.md"],
+["Disarming","music","Final cut — two ghosts disarming the charges.","disarming-suno-package.md"]
 ];
 const archive=document.querySelector("#archive-list"),view=document.querySelector("#territory-view");
 function item([name,role,target]){return '<div class="artifact"><div><div class="artifact-name">'+name+'</div><div class="artifact-role">'+role+'</div></div><div>'+(target==="master"?'<span class="artifact-status">MASTER SOURCE</span>':'<a href="'+file(target)+'">Open artifact →</a>')+'</div></div>'}
