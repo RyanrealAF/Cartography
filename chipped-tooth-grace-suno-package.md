@@ -1,43 +1,70 @@
 # Chipped Tooth Grace — Suno Package
 
-*Suno package delivered 2026-12-01. Song block 4,030 chars, style prompt 300 chars — both under cap. (The archive's older "Chipped tooth grace (1).pdf" predates this version.)*
+*Dec 2 blend delivered 2026-12-02 in side chat e532ff30-55cf-4525-87e9-9e5964ff2e29 (assistant message, 14:34 PST). Ryan's pasted version as the spine, FLEX BITCH folded in. Song block 4,124 chars, style prompt 369 chars — both under cap. Replaces the Dec 1 package, kept on file as chipped-tooth-grace-suno-package.md.*
 
 ```
 [INTRO]
-[spoken, close-mic, cold, almost whispered]
-Sometimes I play my song back
-just to feel the blade again
-Sometimes I play it back
-just to hear what still ain't dead
+[beatless, deep dry close-mic male vocal, calm dismissive confidence]
+You thought the ugly made me ugly
+That's where you got it twisted
+I've seen some shit
+I've done some shit
+I've lived through shit you couldn't sit with
+And somehow
+I still make beautiful shit
+That's the fucking flex, bitch
 
 [VERSE 1]
-[drill pocket, clipped hard-attack delivery, hi-hats rolling, riding the bounce]
-I made beauty from the bait
-made beauty from the bruise
-made beauty from a trap set tight
-made a necklace from the noose
-So if I can sing the Honeypot
-make poison sound like truth
-tell me what the hell I'd make
-if love came clean and followed through
-
-[PRE-HOOK]
-[triplets building, tension tightening, riding the bounce]
-If love came honest
-if love came clean
-no knife behind the smile
-no trick tucked between
-If love stood naked
-if love meant what it seemed
-Lord imagine what I'd make
-if love came clean
+[down-tempo conversational rap, heavy pocket, deliberate bounce, crisp consonants, riding the bounce]
+I made art outta days I was barely alive
+Put a melody over what I couldn't describe
+Made a little bit of gold from a whole lotta grime
+Turned a hell of a chapter to a hell of a rhyme
+They left me nothing but wreckage
+I made a palace from the mess
+They gave me silence, a sentence
+I made a sermon from the stress
+I don't need your permission, your pardon, your praise
+I got beauty still growing in improbable places
+You can measure my worth by the dirt on my shoes
+I got nothing to prove, I got nothing to lose
 
 [HOOK]
-[808 impact, flex echoes across one to two beats before the full hook, male vocal hard-chanted]
+[heavy low-end bounce, confident male vocal, rhythmic and memorable]
 I still make beautiful shit
-That's the fucking flex
-[ad-lib, echoing]
-flex, flex
+After all of that bullshit
+Still got a soul full of color
+Still make a masterpiece outta this shit
+You can talk, you can judge, you can run your damn lips
+I don't give a fuck, I'm still making this shit
+I still make beautiful shit
+That's the fucking flex, bitch
+
+[VERSE 2]
+[laid-back rhythmic delivery, punchy internal rhymes, strong stop-start cadence, riding the bounce]
+I don't need a clean slate, I can work with the stains
+I can make something bloom in the cracks of the pavement
+Got a head full of storms and a heart full of strange
+Still creating little wonders while I'm carrying weight
+They tried to buy me with a smile
+I made a crown out of the trial
+They tried to trap me with a kiss
+I made a hymn out of the miss
+I got scars with a story, not a price on my head
+Got a thousand little things that I could've left dead
+But I took what was broken, put a beat to its chest
+Now the whole damn room gotta deal with what's next
+
+[HOOK]
+[more forceful delivery, bouncing bass, hard claps, brief vocal ruptures]
+I still make beautiful shit
+After all of that bullshit
+Still got a soul full of color
+Still make a masterpiece outta this shit
+You can talk, you can judge, you can run your damn lips
+I don't give a fuck, I'm still making this shit
+I still make beautiful shit
+That's the fucking flex, bitch
 That ain't soft
 That ain't luck
 That's grace with a chipped tooth
@@ -46,121 +73,67 @@ That's pain turned into proof
 That's grace with a chipped tooth
 Say it til the whole room move
 
-[VERSE 2]
-[drums thin, then snap back, increasingly aggressive, riding the bounce]
-I still make beautiful shit
-That's the fucking flex
-They tried to bury beauty
-I kept building it from wrecks
-They put a boot print on my chest
-I made rhythm from the press
-They threw grime across my name
-I made gold from the mess
-I still make beautiful shit
-That's the part they can't explain
-They handed me the ugly
-I kept handing back the flame
-They wanted scars to be the story
-wanted damage as the frame
-but I turned every fucking fracture
-into something worth its name
-I still make beautiful shit
-That's the fucking flex
-You can measure all the damage
-you can count every defect
-You can point at every bruise
-like it proves I should be wrecked
-but the fact I'm still creating
-is the part you can't correct
-They wanted me broken
-Got a hymnal instead
-
-[FLEX CHANT]
-[beat drops to 808 only, male vocal chanting, crowd response, riding the bounce]
-I still make beautiful shit
-That's the fucking flex
-I still make beautiful shit
-That's the fucking flex
-
-[PRE-HOOK 2]
-[darker, stuttering hats, rising pressure, riding the bounce]
-If love came human
-if love dropped the scheme
-no wire in the promise
-no rot inside the dream
-If love quit performing
-if love was what it preached
-God help this whole fake world
-if love came clean
-
-[HOOK]
-[full drums, layered male doubles, flex echoes wider before impact]
-I still make beautiful shit
-That's the fucking flex
-[ad-lib, echoing]
-flex, flex, flex
-That ain't soft
-That ain't luck
-That's grace with a chipped tooth
-That's blood turned into music
-That's pain turned into proof
-That's grace with a chipped tooth
-I'll say it til it's the only truth
-
 [BRIDGE]
-[drums completely absent, dry close-mic confession]
-I don't play it back
-to worship what I made
-I play it back
-to grieve the song
-I never got to make
-And still
-I keep a spark in the ruin
-keep a hymn in the sting
-keep dragging gold from the gutter
-like pain owe me everything
-I still make beautiful shit
-That's the fucking flex
+[beat strips back to piano and sub, deep baritone, measured delivery]
+Some people make enemies
+Some people make excuses
+Some people make a living
+Outta telling you you're useless
+Me
+I make songs
+I make stories
+I make something outta nothing
+I don't do it for the applause
+I do it 'cause the dark is raw
+I could've let it make me bitter
+But I still make beautiful shit
+
+[FINAL VERSE]
+[beat returns with heavier bounce, confident, playful menace, riding the bounce]
+Still got rhythm in the wreckage
+Still got vision in the mess
+Still got beauty in the basement
+Still got fire in the chest
+I don't need to be admired
+I don't need to be accepted
+I just need another canvas
+And a reason to get reckless
+Put the pain inside a picture
+Put the truth inside a lyric
+Make the ugly sound expensive
+Make the broken sound terrific
+No diploma in perfection
+No certificate in grace
+Just a motherfucker making
+Something beautiful from waste
 
 [FINAL HOOK]
-[full-weight drums, widest vocal stack, maximum impact]
+[full beat, stacked male vocals, forceful bounce, short confident ad-libs]
 I still make beautiful shit
-That's the fucking flex
-[ad-lib, echoing]
-flex, flex
-If love came clean
-no catch, no code, no trap
-Just hands that stayed loyal
-stayed true, stayed real like that
-And if love came right
-if it never split or leave
-that's the art I'd make
-that's the truth they'd have to believe
-That ain't soft
-That ain't luck
-That's grace with a chipped tooth
-That's blood turned into music
-That's pain turned into proof
-That's grace with a chipped tooth
-Now tell me what the hell
-you thought I couldn't do
+After all of that bullshit
+Still got a soul full of color
+Still make a masterpiece outta this shit
+You can talk, you can judge, you can run your damn lips
+I don't give a fuck, I'm still making this shit
 I still make beautiful shit
-That's the fucking flex
+I still make beautiful shit
+I still make beautiful shit
+That's the fucking flex, bitch
 
 [OUTRO]
-[spoken, no drums, one haunted piano note hanging]
-That's grace with a chipped tooth
-That's blood turned into music
-That's pain turned into proof
-And if love ever came clean
-Lord knows what I'd create
-I still make beautiful shit
+[beat drops away, dry close-mic baritone]
+Not the money
+Not the image
+Not the people saying I'm different
+The fact that I can walk through all that ugly
+And still make something beautiful
+That's the fucking flex, bitch
 ```
 
 ```
 Style Prompt:
-dark drill trap, slow heavy bounce, 84 BPM, rolling hi-hats, heavy 808 impact, sparse piano, dry close-mic male spoken rap with clipped hard-attack delivery and deliberate pocket riding the bounce, chanted hook not melodic, raw explicit adult delivery, no euphemism, clean mix separation, no autotune
+dark drill trap, down-tempo conversational rap, slow heavy bounce, 84 BPM, rolling hi-hats, heavy low-end 808 bounce, sparse piano and sub, dry close-mic male spoken rap with clipped hard-attack delivery and deliberate pocket riding the bounce, confident male vocal, chanted hook not melodic, raw explicit adult delivery, no euphemism, clean mix separation, no autotune
 
 Arrangement:
-spoken cold intro, drill pocket Verse 1, triplet Pre-Hook, 808 impact Hook, aggressive Verse 2 in three blocks each opening on the flex line, 808-only Flex Chant, darker Pre-Hook 2, full Hook, dry confession Bridge ending on the flex line, full-weight Final Hook ending on the flex line, spoken Outro ending on the flex line
+beatless spoken intro, down-tempo Verse 1, heavy bounce Hook, laid-back Verse 2, forceful Hook with grace chant, stripped Bridge, heavier Final Verse, full Final Hook with triple repeat, beatless Outro
 ```
