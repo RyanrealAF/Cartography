@@ -55,7 +55,9 @@ const artifacts=[
 ["Chipped Tooth Grace — Suno Package","narrative","Suno-ready package — beauty out of bait, bruise, and trap.","chipped-tooth-grace-suno-package.md"],
 ["Two Ponds Down the Road","narrative","Spoken-word sermon — open water, two ponds down the road.","two-ponds-down-the-road.md"],
 ["VIP of a Different Kind","narrative","Spoken-word sermon — the black carpet.","vip-of-a-different-kind-suno-package.md"],
-["Disarming","music","Final cut — two ghosts disarming the charges.","disarming-suno-package.md"]
+["Disarming","music","Final cut — two ghosts disarming the charges.","disarming-suno-package.md"],
+["Government Phone Don't Cut It","music","Verizon-store pitch — the government phone doesn't cut it.","government-phone-dont-cut-it-suno-package.md"],
+["I Don't Lose Phones — Rhythmic Narrative","music","Verizon-store ROI pitch — rhythmic narrative for Suno speech.","i-dont-lose-phones-rhythmic-narrative-suno-package.md"]
 ];
 const archive=document.querySelector("#archive-list"),view=document.querySelector("#territory-view");
 function item([name,role,target]){return '<div class="artifact"><div><div class="artifact-name">'+name+'</div><div class="artifact-role">'+role+'</div></div><div>'+(target==="master"?'<span class="artifact-status">MASTER SOURCE</span>':'<a href="'+file(target)+'">Open artifact →</a>')+'</div></div>'}
